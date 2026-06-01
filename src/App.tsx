@@ -150,7 +150,7 @@ export default function App() {
 
             {/* Social Media Buttons */}
             <div style={{ display: 'flex', gap: '16px', justifyContent: 'center' }}>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" style={{
+              <a href="https://www.linkedin.com/in/ketan-chavan260905/" target="_blank" rel="noopener noreferrer" style={{
                 backgroundColor: '#0a66c2',
                 color: '#fff',
                 padding: '12px 32px',
@@ -165,7 +165,7 @@ export default function App() {
               }} onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = '#084fa0')} onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = '#0a66c2')}>
                 LinkedIn
               </a>
-              <a href="https://github.com" target="_blank" rel="noopener noreferrer" style={{
+              <a href="https://github.com/Ketan2605chavan" target="_blank" rel="noopener noreferrer" style={{
                 backgroundColor: '#333',
                 color: '#fff',
                 padding: '12px 32px',
@@ -206,9 +206,18 @@ export default function App() {
                 color: '#666',
                 fontSize: '14px',
                 textAlign: 'center',
-                padding: '20px'
+                padding: '0'
               }}>
-                Photo Coming Soon
+                <img 
+                  src="/profile-photo.jpg" 
+                  alt="Ketan Chavan" 
+                  style={{
+                    width: '100%',
+                    height: '100%',
+                    objectFit: 'cover',
+                    objectPosition: 'center'
+                  }}
+                />
               </div>
             </div>
             
@@ -238,7 +247,7 @@ export default function App() {
               </div>
               
               {/* Download Resume Button */}
-              <a href="/Ketan-Resume.pdf" download style={{
+              <a href="/Ketan-Resume.pdf" download="Ketan-Resume.pdf" style={{
                 backgroundColor: '#CDDC39',
                 color: '#000',
                 padding: '14px 40px',
